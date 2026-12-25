@@ -167,3 +167,105 @@ D. A list of solution building blocks
 **Why the others score less:** Refusing all work until complete governance exists is right in instinct but too rigid (proportionate beats perfect). Starting product evaluation meets the deadline but selects a solution with no agreed scope or principles. Jumping to Technology Architecture design puts technology before business need.
 
 *Memory hook: Sequence and proportionality — just enough governance, agree the Vision, then select.*
+
+## Practice questions — Phases B to H (§4.10–§4.13)
+
+### 1. In Phase B, gap analysis compares which two things?
+A. Baseline Business Architecture and target Business Architecture
+B. Architecture Vision and Statement of Architecture Work
+C. Work packages and the Architecture Roadmap
+D. Baseline Technology Architecture and target Technology Architecture
+
+**Answer: A.** Gap analysis always compares baseline (current) with target (future) for that domain.
+*Memory hook: Gap = baseline → target, in every domain.*
+
+### 2. Phase C develops which two architectures?
+A. Business and Technology
+B. Data and Application
+C. Application and Technology
+D. Business and Data
+
+**Answer: B.** Phase C is Information Systems Architectures: Data Architecture and Application Architecture.
+*Memory hook: C = Data + Applications (the information systems).*
+
+### 3. What is the main purpose of Phase D?
+A. Prioritise migration projects by cost and value
+B. Govern implementation projects for compliance
+C. Develop the target Technology Architecture that supports the Business, Data and Application Architectures
+D. Identify stakeholders and their concerns
+
+**Answer: C.** Technology Architecture exists to support the architectures above it — never technology for its own sake.
+*Memory hook: D supports B and C.*
+
+### 4. Which set of outputs belongs to Phase E?
+A. Architecture Vision, Statement of Architecture Work
+B. Baseline and target Business Architecture
+C. Architecture Roadmap with costs and priorities
+D. Work packages, transition architectures and solution options
+
+**Answer: D.** Phase E turns gaps into solution options grouped as work packages, with transition architectures for intermediate states.
+*Memory hook: E designs the bridge — options, work packages, transitions.*
+
+### 5. A transition architecture is best described as:
+A. An intermediate architecture state on the way from baseline to target
+B. The final target architecture
+C. A temporary dispensation from governance
+D. The architecture of a single project
+
+**Answer: A.** Large changes are delivered through intermediate states, each a coherent architecture in its own right.
+*Memory hook: Transition = stepping stone, not the destination.*
+
+### 6. Phase F, Migration Planning, mainly produces:
+A. The Architecture Vision
+B. Compliance assessments of implementation projects
+C. A prioritised, costed Architecture Roadmap and implementation plan
+D. Baseline and target Data Architecture
+
+**Answer: C.** Phase F sequences work packages by value, cost, risk and dependency.
+*Memory hook: F schedules the crossing — Roadmap, costs, priorities.*
+
+### 7. What is the main purpose of Phase G?
+A. Develop the target Application Architecture
+B. Ensure implementation projects comply with the architecture, through governance
+C. Identify solution options and work packages
+D. Establish architecture principles
+
+**Answer: B.** Implementation Governance: compliance reviews, dispensations and change requests while projects build.
+*Memory hook: G builds it — under governance.*
+
+### 8. Phase H, Architecture Change Management, may trigger what?
+A. A new ADM cycle, starting again at Phase A
+B. Immediate selection of a vendor product
+C. Cancellation of all architecture governance
+D. Freezing of requirements
+
+**Answer: A.** When change is significant enough, Phase H starts a new cycle; small changes are handled within change management.
+*Memory hook: H maintains it — or restarts the loop.*
+
+### 9. Requirements Management in the ADM is responsible for:
+A. Writing all requirements in Phase A, then freezing them
+B. Managing requirements continuously — adding, changing and tracing them across all phases
+C. Approving the Architecture Roadmap
+D. Selecting solution building blocks
+
+**Answer: B.** Requirements evolve throughout the cycle; traceability links them to architecture decisions.
+*Memory hook: Requirements in the middle, always moving.*
+
+### 10. A gap identified in Phase B is actually closed when?
+A. Phase E identifies solution options
+B. Phase F prioritises the Roadmap
+C. Phase G implementation projects deliver the change under governance
+D. Phase A agrees the Architecture Vision
+
+**Answer: C.** Designing and scheduling the closure is not closing it — delivery in Phase G is.
+*Memory hook: B–D find the gaps, E designs the bridge, F schedules the crossing, G builds it, H maintains it.*
+
+## Practitioner scenario — dependencies versus visible value
+
+**Scenario:** The target architecture for customer onboarding is approved. Phase E identified three work packages: (1) customer data clean-up, (2) digital onboarding portal, (3) retirement of legacy paper forms. The portal depends on clean customer data. In Phase F, the sponsor wants the portal delivered first because it has the visible business value, and asks to drop the data clean-up to save cost. The Roadmap is not yet approved.
+
+**Best answer:** Keep the dependency sequence in the Roadmap — data clean-up first as an enabling work package — and show the sponsor the cost/risk trade-off of reversing it, so the prioritisation decision is made with the dependency impact visible before Roadmap approval.
+
+**Why the others score less:** Delivering the portal first and dropping clean-up moves cost and risk into the portal project, where it surfaces late. Refusing any change is too rigid — Phase F exists to prioritise, and the sponsor is entitled to decide with the trade-off visible. Restarting at Phase A is disproportionate; a prioritisation disagreement does not invalidate the Vision.
+
+*Memory hook: Phase E finds the dependencies, Phase F makes the trade-off visible. The architect does not veto the sponsor — the architect ensures the decision is informed.*
