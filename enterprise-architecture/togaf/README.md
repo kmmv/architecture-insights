@@ -6,3 +6,5 @@ Enterprise architecture practice using the TOGAF Standard, 10th Edition — ADM 
 
 - [Chapter 4 — Introduction to the ADM: Governance before products](chapter-04-introduction-to-the-adm.md)
   Quick summary, ADM phase map, the ADM as a story (one process from gap to closed), practice questions with explanations, memory hooks, and a Practitioner scenario.
+- [Chapter 5 — ADM Techniques: Which technique, in which phase](chapter-05-adm-techniques.md)
+  Technique/phase map, the three traps, principle template and quality criteria, practice questions with explanations, memory hooks, and a readiness Practitioner scenario.
