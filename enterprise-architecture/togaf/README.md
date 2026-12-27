@@ -8,3 +8,5 @@ Enterprise architecture practice using the TOGAF Standard, 10th Edition — ADM 
   Quick summary, ADM phase map, the ADM as a story (one process from gap to closed), practice questions with explanations, memory hooks, and a Practitioner scenario.
 - [Chapter 5 — ADM Techniques: Which technique, in which phase](chapter-05-adm-techniques.md)
   Technique/phase map, the three traps, principle template and quality criteria, practice questions with explanations, memory hooks, and a readiness Practitioner scenario.
+- [Chapter 6 — Applying the ADM: Tailored, not waterfall](chapter-06-applying-the-adm.md)
+  Tailoring, iteration cycles vs architecture levels, partitioning, security and SOA, practice questions with explanations, memory hooks, and a proportionate-tailoring Practitioner scenario.
